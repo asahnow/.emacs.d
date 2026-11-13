@@ -24,7 +24,8 @@
    `(("." . ,(file-name-concat user-emacs-directory "backups"))))
 
   (face-font-family-alternatives
-   '(("Bricolage Grotesque" "Palatino Linotype")))
+   '(("Iosevka Term SS12 Extended" "Cascadia Code SemiLight")
+     ("Bricolage Grotesque" "Palatino Linotype")))
   
   :custom-face
   (default ((((type graphic))
