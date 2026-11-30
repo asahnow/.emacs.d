@@ -5,6 +5,7 @@
 ;;; Code:
 (use-package emacs
   :config
+  (prefer-coding-system 'utf-8)
   ;; Windows: Let Emacs draw cursor instead of using system’s pointer
   (when (boundp 'w32-use-visible-system-caret)
     (setq w32-use-visible-system-caret nil))
@@ -40,5 +41,8 @@
   (custom-enabled-themes
    '(alabaster-themes-light-bg
      newcomers-presets)))
+
+(use-package org-mouse
+  :after org)
 
 ;;; init.el ends here
